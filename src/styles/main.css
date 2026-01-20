@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+}
+
+h1 {
+  color: #c0392b;
+}
+
+.product-card {
+  background: white;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+}
